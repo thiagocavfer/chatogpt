@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171b27">
+<meta name="description" content="Pergunte qualquer coisa. Receba uma resposta desnecessariamente longa, rebuscada e sem nexo.">
+<title>chatoGPT — Muito a dizer. Nada a concluir.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside id="sidebar">
+  <a class="brand" href="./" aria-label="chatoGPT início"><span class="mark" aria-hidden="true">c<span>.</span></span><span>chato<span class="accent">GPT</span></span></a>
+  <button id="new" class="new"><span class="plus">+</span> Nova conversa</button>
+  <div class="history"><h2>CONVERSAS</h2><div id="history-list"><p class="history-empty">Nenhum devaneio por aqui.</p></div></div>
+  <div class="side-footer"><div class="mini-mark">c.</div><div><strong>chatoGPT</strong><small>Modelo de confusão avançada</small></div></div>
+</aside>
+<main>
+<header><div class="header-left"><button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button><span class="mobile-brand">chato<span class="accent">GPT</span></span><span class="desktop-heading">Sala de deliberações</span></div><span class="status"><i></i> Prolixidade máxima</span></header>
+<div id="scroll" class="scroll">
+  <section id="welcome" class="welcome">
+    <div class="hero-mark" aria-hidden="true">c<span>.</span><div class="orbit"></div></div>
+    <div class="eyebrow"><span></span> O ASSISTENTE MENOS OBJETIVO DO MUNDO</div>
+    <h1>Uma simples pergunta.<br><em>Uma desnecessária dissertação.</em></h1>
+    <p>Por que ir direto ao ponto se é possível contorná-lo por vinte parágrafos? Pergunte qualquer coisa ao chatoGPT.</p>
+    <div class="suggestions">
+      <button data-prompt="Por que o céu é azul?"><span class="suggestion-icon">☀</span><span>Por que o céu é azul?<small>Uma questão aparentemente simples</small></span><span class="corner">↗</span></button>
+      <button data-prompt="Quanto é 2 + 2?"><span class="suggestion-icon">＋</span><span>Quanto é 2 + 2?<small>A matemática nunca esteve tão confusa</small></span><span class="corner">↗</span></button>
+      <button data-prompt="Qual é o sentido da vida?"><span class="suggestion-icon">✳</span><span>Qual é o sentido da vida?<small>Prepare-se para não descobrir</small></span><span class="corner">↗</span></button>
+      <button data-prompt="O que devo comer no almoço?"><span class="suggestion-icon">◉</span><span>O que devo comer no almoço?<small>Uma digressão gastronômica</small></span><span class="corner">↗</span></button>
+    </div>
+  </section>
+  <section id="messages" class="messages" aria-label="Conversa" aria-live="polite"></section>
+</div>
+<div class="composer-area">
+  <form id="form" class="composer"><textarea id="prompt" placeholder="Pergunte qualquer coisa..." aria-label="Digite sua pergunta" rows="1" maxlength="3000" required></textarea><button type="submit" id="send" aria-label="Enviar pergunta" title="Enviar pergunta"><span>↑</span></button></form>
+  <div class="footnote">chatoGPT é uma brincadeira. As respostas são satíricas, inventadas e não servem como fonte de informação.</div>
+</div>
+</main>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="app.js"></script>
+</body></html>
